@@ -6,6 +6,8 @@ My portfolio brings together data storytelling, analytics, applied AI, research,
 
 ## Selected work
 
+- **[Pittsburgh Air Quality Capstone](https://anandshrey.github.io/Shreyas-Anand-portfolio/pittsburgh-air-quality/)** — A City of Pittsburgh ConsultingLab engagement covering air quality monitoring gaps, Tableau exploration, stakeholder research and nine practical recommendations. Includes five original team figures, archived presentation visuals, a packaged Tableau workbook, and documented Python/SQLite source code.
+
 - **[The Architecture of a Layover](https://anandshrey.github.io/Shreyas-Anand-portfolio/final-project-part-three)** — A story about what average scheduled waits hide, using historical flight listings, long-wait comparisons, and local clock time. Follow the process in [Part I](https://anandshrey.github.io/Shreyas-Anand-portfolio/final-project-part-one), [Part II](https://anandshrey.github.io/Shreyas-Anand-portfolio/final-project-part-two), and [Part III](https://anandshrey.github.io/Shreyas-Anand-portfolio/final-project-part-three).
 - **[Data visualization examples](https://anandshrey.github.io/Shreyas-Anand-portfolio/dataviz-examples)** — Four interactive Tableau views covering government debt, COVID-19 data, the financial crisis, and trust in news media.
 - **[Critique by Design](https://anandshrey.github.io/Shreyas-Anand-portfolio/critique-by-design)** — A critique and redesign of a car-brand dependability ranking, with wireframes, peer feedback, and a final ranked chart and country map.
