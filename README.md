@@ -6,6 +6,8 @@ My portfolio brings together data storytelling, analytics, applied AI, research,
 
 ## Selected work
 
+- **[The AI Farm / Shoptaki Capstone](https://anandshrey.github.io/Shreyas-Anand-portfolio/ai-farm/)** — A completed CMU MISM capstone: a governed, self-healing control plane for Smartchain microservices. Includes my Decision Agents deep-dive, architecture, contracts-first integration, a 45-run benchmark, measured results, limitations, team ownership, and interview notes. Agents propose; ActionGate and the platform own execution authority.
+
 - **[Pittsburgh Air Quality Capstone](https://anandshrey.github.io/Shreyas-Anand-portfolio/pittsburgh-air-quality/)** — A City of Pittsburgh ConsultingLab engagement covering air quality monitoring gaps, Tableau exploration, stakeholder research and nine practical recommendations. Includes five original team figures, archived presentation visuals, a packaged Tableau workbook, and documented Python/SQLite source code.
 
 - **[The Architecture of a Layover](https://anandshrey.github.io/Shreyas-Anand-portfolio/final-project-part-three)** — A story about what average scheduled waits hide, using historical flight listings, long-wait comparisons, and local clock time. Follow the process in [Part I](https://anandshrey.github.io/Shreyas-Anand-portfolio/final-project-part-one), [Part II](https://anandshrey.github.io/Shreyas-Anand-portfolio/final-project-part-two), and [Part III](https://anandshrey.github.io/Shreyas-Anand-portfolio/final-project-part-three).
@@ -38,6 +40,10 @@ The site links to my Google Data Analytics and Google Business Intelligence Prof
 ## Site maintenance
 
 The homepage is `index.html`. Its styles and interactions are isolated in `assets/portfolio/`. Existing coursework pages use their original GitHub Pages rendering; the homepage assets do not apply to them. `404.html` recovers known obsolete navigation addresses and provides visible links for other missing pages.
+
+The AI Farm case study is `ai-farm/index.html`, served at `ai-farm/`. It reuses the portfolio stylesheet and the existing capstone components in `assets/pittsburgh/case.css`, with additions scoped to `.ai-farm` in `assets/ai-farm/case.css`. Its local architecture SVG also appears in the homepage feature card. It adds no JavaScript or external image dependencies. Sponsor code, internal links, and private documents are not published.
+
+This is a static GitHub Pages repository with no package manifest or build/lint command. To preview it, serve the repository root with a static HTTP server and open `/ai-farm/`. When checking under the deployed project prefix, mount it at `/Shreyas-Anand-portfolio/` and verify the homepage card, case-study anchors, narrow-screen layout, and return navigation. Existing Markdown coursework routes are rendered by GitHub Pages.
 
 ## AI acknowledgements
 
